@@ -85,7 +85,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(213, 25);
             this.label2.TabIndex = 6;
-            this.label2.Text = "Developed by SAFNI mj";
+            this.label2.Text = "Developed by Kelvin Mutuku";
             // 
             // process1
             // 

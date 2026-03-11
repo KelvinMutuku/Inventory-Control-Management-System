@@ -17,7 +17,7 @@ namespace inventory
         {
             InitializeComponent();
         }
-        SqlConnection Con = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\Administrator\Documents\inventorydb.mdf;Integrated Security=True;Connect Timeout=30");
+        SqlConnection Con = new SqlConnection(@"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\Administrator\Documents\GitHub\Inventory-Control-Management-System\inventorydb.mdf;Integrated Security=True;Connect Timeout=30");
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {
@@ -63,6 +63,11 @@ namespace inventory
         private void label7_Click(object sender, EventArgs e)
         {
             Application.Exit();
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
